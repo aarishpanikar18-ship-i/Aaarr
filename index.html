@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For You 💖</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      font-family: 'Poppins', sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #ffdee9, #b5fffc);
+    }
+
+    .container {
+      text-align: center;
+      background: white;
+      padding: 25px;
+      border-radius: 20px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+      max-width: 320px;
+      width: 90%;
+    }
+
+    h1 {
+      font-size: 24px;
+      margin-bottom: 15px;
+    }
+
+    img {
+      width: 180px;
+      border-radius: 15px;
+      margin-bottom: 20px;
+    }
+
+    .buttons {
+      display: flex;
+      gap: 15px;
+    }
+
+    .btn {
+      flex: 1;
+      padding: 15px;
+      border-radius: 15px;
+      color: white;
+      font-size: 18px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      user-select: none;
+    }
+
+    .yes {
+      background: #4CAF50;
+      transform: scale(1);
+    }
+
+    .no {
+      background: #E53935;
+      transform: scale(1);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>Will you be my Valentine? 💘</h1>
+
+    <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExMGY5cHhwb2R4djhzbm5meHR1NzN3d3BzN2o0b3djeW1sanhjMTlvbiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/eFFgL0dTHWyjBx7wLo/giphy.gif" alt="cute gif">
+
+    <div class="buttons">
+      <div class="btn yes" onclick="yesClick()">YES 💖</div>
+      <div class="btn no" onclick="noClick()">NO 😢</div>
+    </div>
+  </div>
+
+  <script>
+    let stage = 0;
+
+    function noClick() {
+      const yes = document.querySelector('.yes');
+      const no = document.querySelector('.no');
+      stage++;
+
+      if (stage === 1) {
+        no.textContent = "Are you sure?";
+        yes.style.transform = "scale(1.2)";
+        no.style.transform = "scale(0.9)";
+      } else if (stage === 2) {
+        no.textContent = "Nakhra much?";
+        yes.style.transform = "scale(1.4)";
+        no.style.transform = "scale(0.75)";
+      } else {
+        no.textContent = "Please 🥺?";
+        yes.style.transform = "scale(1.6)";
+        no.style.transform = "scale(0.6)";
+      }
+    }
+
+    function yesClick() {
+      document.body.innerHTML =
+        '<div style="display:flex;justify-content:center;align-items:center;height:100vh;background:linear-gradient(135deg,#ff9a9e,#fad0c4);font-family:Poppins,sans-serif;text-align:center;padding:20px;">' +
+        '<h1>YAYYYY 💕<br>You just made me the happiest 🥰</h1>' +
+        '</div>';
+    }
+  </script>
+
+</body>
+</html>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
